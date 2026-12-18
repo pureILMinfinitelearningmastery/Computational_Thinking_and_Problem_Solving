@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Lecture_2.1_HW_Problem_1"/>
+        <attribute name="authors" value="Administrator"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 11.28.28 AM"/>
+        <attribute name="created" value="QWRtaW5pc3RyYXRvcjtERVNLVE9QLUJPN1JLVVY7MjAyNi0xMi0xODsxMC41NC4xMSBBTTszNzI3"/>
+        <attribute name="edited" value="QWRtaW5pc3RyYXRvcjtERVNLVE9QLUJPN1JLVVY7MjAyNi0xMi0xODsxMS4yOC4yOCBBTTsxOzM4NDU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="distance" type="Real" array="False" size=""/>
+            <declare name="time" type="Integer" array="False" size=""/>
+            <comment text="here we took inputs from the user"/>
+            <output expression="&quot;Enter the distance traveled in km here:- &quot;" newline="False"/>
+            <input variable="distance"/>
+            <output expression="&quot;Enter the time in hours here:- &quot;" newline="True"/>
+            <input variable="time"/>
+            <comment text="here we will calculate the speed and show the output"/>
+            <declare name="speedResult" type="Real" array="False" size=""/>
+            <comment text="I choosed a real variable for storing the result"/>
+            <assign variable="speedResult" expression="distance/time"/>
+            <declare name="speedIntegerValue" type="Integer" array="False" size=""/>
+            <comment text="I choosed a integer variable for storing the result"/>
+            <assign variable="speedIntegerValue" expression="distance/time"/>
+            <comment text="here is where we got the wrong answer because the expression automatically promoted the type to real but the third variable was an integer therefore it automatically did Narrowing type conversion"/>
+            <output expression="&quot;the result is:- &quot; &amp; speedIntegerValue" newline="True"/>
+            <comment text="here is where we got the correct answer because we correctly used a real variable to store coz we knew the answer is expected in the decimal form"/>
+            <output expression="&quot;the result is:- &quot; &amp; speedResult" newline="True"/>
+            <comment text="here is where you write the expression directly no need of third variable (but storing your answer in a third variable is a good practice will help you in bigger problems)"/>
+            <output expression="&quot;the result is:- &quot; &amp; distance/time" newline="True"/>
+            <comment text="Conclusion:- The problem teaches you that when an expression is calculated it is automatically type promoted but when you use a third variable you need to be carefull while storing the datatypes"/>
+        </body>
+    </function>
+</flowgorithm>
